@@ -3,6 +3,7 @@ Versions
 
 2026-12-31
 ----------
+* Java: moving 17, 21 & 25 from Ubuntu 24.04 (noble) to Ubuntu 26.04 (resolute), and bumping Java 25 to 25.0.5
 * PHP: bumping composer (2.11.3) and php-cs-fixer (3.95.32)
 
 2026-11-30
