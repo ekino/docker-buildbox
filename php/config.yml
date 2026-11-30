@@ -11,8 +11,8 @@ test_config: &test_config
     - php /tmp/test.php
     - aws --version
 build_args: &build_args
-  COMPOSER_VERSION: 2.10.1
-  PHP_CS_FIXER_VERSION: 3.95.11
+  COMPOSER_VERSION: 2.11.3
+  PHP_CS_FIXER_VERSION: 3.95.32
   REDIS_VERSION: 6.3.0
   XDEBUG_VERSION: 3.5.3
 versions:
