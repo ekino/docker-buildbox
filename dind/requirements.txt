@@ -1,2 +1,2 @@
-pipenv==2026.12.4
+pipenv==2026.12.6
 azure-cli==2.94.0
