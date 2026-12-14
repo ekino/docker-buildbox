@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21.0.13_9-jdk-resolute AS base
+FROM eclipse-temurin:21.0.13.1_2-jdk-resolute AS base
 
 LABEL maintainer="opensource@ekino.com"
 LABEL org.opencontainers.image.source="https://github.com/ekino/docker-buildbox/"
