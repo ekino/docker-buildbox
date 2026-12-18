@@ -1,1 +1,1 @@
-prowler==5.54.0
+prowler==5.55.0
