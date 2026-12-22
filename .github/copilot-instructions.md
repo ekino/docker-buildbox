@@ -33,7 +33,7 @@ Each image has its own directory with:
 3. **Chrome** (`chrome/`) - Chromium browser + Node.js LTS
 4. **DIND** (`dind/`) - Docker-in-Docker with AWS/Azure CLI
 5. **Golang** (`golang/`) - Go + AWS CLI, Gitleaks, GolangCI-Lint, etc.
-6. **Java** (`java/`) - Java 17/21 + AWS CLI, Maven, tools
+6. **Java** (`java/`) - Java 17/21/25/27 + AWS CLI, Maven, tools
 7. **Node** (`node/`) - Node.js + AWS CLI
 8. **PHP** (`php/`) - PHP 8.2/8.3/8.4 + Composer, Blackfire, AWS CLI
 9. **Platform.sh** (`platformsh/`) - Platform.sh CLI

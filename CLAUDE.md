@@ -211,7 +211,7 @@ and the whole `merge` job key off it.
 - **chrome**: Chromium + Node.js LTS
 - **dind**: Docker-in-Docker + AWS/Azure CLI
 - **golang**: Go + AWS CLI, Gitleaks, GolangCI-Lint, tools
-- **java**: Java 17/21 + AWS CLI, Maven, tools
+- **java**: Java 17/21/25/27 + AWS CLI, Maven, tools
 - **node**: Node.js + AWS CLI
 - **php**: PHP 8.2/8.3/8.4 + Composer, Blackfire, AWS CLI
 - **platformsh**: Platform.sh CLI
