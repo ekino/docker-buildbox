@@ -22,3 +22,8 @@ versions:
       - linux/amd64
       - linux/arm64
     test_config: *test_config
+  "27":
+    platforms:
+      - linux/amd64
+      - linux/arm64
+    test_config: *test_config
